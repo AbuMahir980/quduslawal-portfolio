@@ -2412,6 +2412,11 @@ lru-cache@^5.1.1:
   dependencies:
     yallist "^3.0.2"
 
+lucide-react@^1.90.0:
+  version "1.90.0"
+  resolved "https://registry.yarnpkg.com/lucide-react/-/lucide-react-1.90.0.tgz#784de7274ce7eafeab1f60bdfe30f7a8be025c41"
+  integrity sha512-XI8n7p0/a/mayznuOyYTGudRESzIJcjJfQkZw7/leue3gAjr7wQYcSNnrI1ZY05avg9c1mbyOm+JobTKmfq5nw==
+
 magic-string@^0.30.21:
   version "0.30.21"
   resolved "https://registry.yarnpkg.com/magic-string/-/magic-string-0.30.21.tgz#56763ec09a0fa8091df27879fd94d19078c00d91"

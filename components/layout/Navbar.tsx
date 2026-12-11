@@ -1,15 +1,17 @@
 import Link from "next/link";
 import Container from "../ui/Container";
+import MobileMenu from "./MobileMenu";
 
 const navigationLinks = [
   { label: "About", href: "/#about" },
   { label: "Work", href: "/#work" },
   { label: "Contact", href: "/#contact" }
+
 ];
 
 export default function Navbar() {
   return (
-    <header className="border-b border-border bg-background">
+    <header className="relative border-b border-border bg-background">
       <Container className="flex h-20 items-center justify-between">
         <Link
           href="/"
@@ -40,6 +42,8 @@ export default function Navbar() {
         >
           Let&apos;s talk ↗
         </Link>
+
+        <MobileMenu links={navigationLinks} />
       </Container>
     </header>
 
