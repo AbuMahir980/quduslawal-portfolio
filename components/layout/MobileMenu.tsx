@@ -42,7 +42,7 @@ export default function MobileMenu({ links }: MobileMenuProps) {
         aria-label={isOpen ? "Close navigation" : "Open navigation"}
         aria-expanded={isOpen}
         aria-controls="mobile-navigation"
-        className="flex h-11 w-11 items-center justify-center rounded-md text-foreground transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-primary"
+        className="flex h-11 w-11 items-center justify-center rounded-md text-foreground transition-colors hover:text-primary focus-indicator"
       >
         {isOpen ? (
           <X size={26} aria-hidden="true" />
@@ -63,7 +63,7 @@ export default function MobileMenu({ links }: MobileMenuProps) {
               key={href}
               href={href}
               onClick={closeMenu}
-              className="text-base font-medium text-muted transition-colors hover:text-primary"
+              className="text-base font-medium text-muted transition-colors hover:text-primary focus-indicator"
             >
               {label}
             </Link>
@@ -72,7 +72,7 @@ export default function MobileMenu({ links }: MobileMenuProps) {
           <Link
             href="/#contact"
             onClick={closeMenu}
-            className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 font-semibold text-white"
+            className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 font-semibold text-white focus-indicator"
           >
             Let&apos;s talk
             <ArrowUpRight size={18} aria-hidden="true" />

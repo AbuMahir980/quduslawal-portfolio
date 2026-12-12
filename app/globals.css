@@ -39,3 +39,41 @@ body {
   color: var(--foreground);
   font-family: var(--font-manrope), Arial, sans-serif;
 }
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .animate-fade-up {
+    animation-name: fade-up;
+    animation-duration: 900ms;
+    animation-timing-function: ease-out;
+    animation-fill-mode: both;
+  }
+  .animate-fade-up:focus-within {
+    /* Keep focused controls visible without restarting the animation. */
+    opacity: 1 !important;
+  }
+}
+
+@utility focus-indicator {
+  @apply focus-visible:outline-2
+    focus-visible:outline-offset-4
+    focus-visible:outline-foreground
+    focus-visible:ring-2
+    focus-visible:ring-accent-soft;
+}
+
+@utility focus-indicator-dark {
+  @apply focus-visible:outline-2
+    focus-visible:outline-offset-4
+    focus-visible:outline-primary-soft;
+}

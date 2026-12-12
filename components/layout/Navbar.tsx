@@ -16,7 +16,7 @@ export default function Navbar() {
       <Container className="flex h-20 items-center justify-between">
         <Link
           href="/"
-          className="text-2xl font-extrabold tracking-tight"
+          className="text-2xl font-extrabold tracking-tight focus-indicator"
           aria-label="Qudus Lawal - Homepage"
         >
           QL<span className="text-primary">.</span>
@@ -30,7 +30,7 @@ export default function Navbar() {
             <Link
               key={href}
               href={href}
-              className="text-sm font-medium text-muted transition-colors hover:text-primary"
+              className="text-sm font-medium text-muted transition-colors hover:text-primary focus-indicator"
             >
               {label}
             </Link>
@@ -39,7 +39,7 @@ export default function Navbar() {
 
         <Link
           href="/#contact"
-          className="hidden rounded-full border border-primary px-5 py-2.5 text-sm font-semibold text-primary transition-colors hover:bg-primary hover:text-white md:inline-flex"
+          className="hidden rounded-full border border-primary px-5 py-2.5 text-sm font-semibold text-primary transition-colors hover:bg-primary hover:text-white md:inline-flex focus-indicator"
         >
           Let&apos;s talk ↗
         </Link>

@@ -50,7 +50,7 @@ export default async function Footer() {
 
           <Link
             href="/#contact"
-            className="inline-flex items-center gap-2 font-semibold transition-colors hover:text-accent"
+            className="inline-flex items-center gap-2 font-semibold transition-colors hover:text-accent focus-indicator-dark"
           >
             Let&apos;s connect
             <ArrowUpRight
@@ -72,7 +72,7 @@ export default async function Footer() {
                 href={href}
                 target={external ? "_blank" : undefined}
                 rel={external ? "noopener noreferrer" : undefined}
-                className="group inline-flex items-center gap-2.5 text-sm text-zinc-300 transition-colors hover:text-white"
+                className="group inline-flex items-center gap-2.5 text-sm text-zinc-300 transition-colors hover:text-white focus-indicator-dark"
               >
                 <Icon
                   size={22}
@@ -99,7 +99,7 @@ export default async function Footer() {
 
           <a
             href="#top"
-            className="inline-flex items-center gap-2 text-sm text-zinc-300 transition-colors hover:text-white"
+            className="inline-flex items-center gap-2 text-sm text-zinc-300 transition-colors hover:text-white focus-indicator-dark"
           >
             Back to top
             <ArrowUp
