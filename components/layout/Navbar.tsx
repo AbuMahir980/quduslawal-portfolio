@@ -1,6 +1,7 @@
 import Link from "next/link";
-import Container from "../ui/Container";
+
 import MobileMenu from "./MobileMenu";
+import Container from "@/components/ui/Container";
 
 const navigationLinks = [
   { label: "About", href: "/#about" },

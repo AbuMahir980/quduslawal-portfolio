@@ -5,7 +5,10 @@ import {
   Geist_Mono,
 } from "next/font/google";
 import "./globals.css";
-import Navbar from "../components/layout/Navbar";
+
+import Footer from "@/components/layout/Footer";
+import Navbar from "@/components/layout/Navbar";
+
 
 const manrope = Manrope({
   variable: "--font-manrope",
@@ -37,9 +40,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${manrope.variable} ${playfairDisplay.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
+      <body id="top" className="min-h-full flex flex-col">
         <Navbar />
-        {children} 
+        {children}
+        <Footer />
       </body>
     </html>
   );
