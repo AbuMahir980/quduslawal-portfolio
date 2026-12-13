@@ -1,36 +1,226 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Qudus Lawal — Personal Portfolio
 
-## Getting Started
+> I build software for a world beyond the screen.
 
-First, run the development server:
+A personal portfolio exploring the intersection of software
+engineering, human experiences and applied AI.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Designed and developed with an emphasis on editorial
+storytelling, accessible interactions, maintainable architecture
+and performance-conscious engineering.
+
+## Project objectives
+
+- Present professional work through meaningful engineering stories.
+- Demonstrate frontend, backend integration and applied AI capabilities.
+- Build reusable and maintainable software components.
+- Apply accessibility and responsive design principles.
+- Practise structured testing, debugging and software delivery.
+- Respect intellectual property and project confidentiality.
+
+## Technology stack
+
+- Next.js — App Router
+- React
+- TypeScript
+- Tailwind CSS
+- Motion
+- Lucide React
+- React Icons
+- Yarn
+- ESLint
+
+## Features
+
+- Responsive editorial design system.
+- Persistent mobile navigation.
+- Accessible navigation and interactive elements.
+- Scroll-triggered animations.
+- Reduced-motion support.
+- Alternating project showcase layouts.
+- Expandable engineering case studies.
+- Categorised technical capabilities.
+- Independently expandable skill panels.
+- Direct professional contact links.
+- Confidentiality-aware project presentation.
+
+## Architecture
+
+```text
+app/
+  globals.css
+  layout.tsx
+  page.tsx
+  icon.svg
+
+components/
+  layout/
+    Navbar.tsx
+    MobileMenu.tsx
+    Footer.tsx
+
+  sections/
+    Hero.tsx
+    About.tsx
+    Work.tsx
+    Capabilities.tsx
+    Contact.tsx
+
+  ui/
+    Container.tsx
+    ProjectCard.tsx
+    Reveal.tsx
+
+data/
+  projects.ts
+
+public/
+  images/
+    projects/
+
+utils/
+  date.ts
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The application separates project content, presentation,
+layout and shared utilities.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Server Components are used where client-side interactivity
+is unnecessary. Client-side behaviour is introduced for
+specific interactive features.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Project information is maintained in a typed data model,
+allowing reusable components to render different projects
+without duplicating presentation logic.
 
-## Learn More
+## Engineering decisions
 
-To learn more about Next.js, take a look at the following resources:
+### Accessibility
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Semantic HTML, descriptive accessible names, keyboard
+navigation, visible focus indicators and reduced-motion
+preferences guide interactive component development.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Native HTML disclosure elements are used for expandable
+content where additional JavaScript state is unnecessary.
 
-## Deploy on Vercel
+### Performance
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The architecture prioritises static prerendering, selective
+client-side interactivity and reusable components.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Next.js Image is used to support responsive image delivery
+and image optimization where appropriate.
+
+Performance is evaluated using Lighthouse and Chrome DevTools.
+
+### Design system
+
+The visual identity combines warm neutral surfaces, indigo
+accents, editorial typography and reusable design tokens.
+
+The design system prioritises consistency, readability and
+responsive behaviour.
+
+### Security and confidentiality
+
+Proprietary source code, confidential information and
+restricted organisational data are not included in this
+repository.
+
+Project imagery is limited to approved screenshots,
+publicly shareable material and clearly labelled
+conceptual illustrations.
+
+## Getting started
+
+### Prerequisites
+
+- Node.js 24
+- Yarn Classic 1.x
+
+### Installation
+
+```bash
+git clone https://github.com/AbuMahir980/quduslawal-portfolio.git
+
+cd quduslawal-portfolio
+
+yarn install --frozen-lockfile
+```
+
+### Development
+
+```bash
+yarn dev
+```
+
+Open http://localhost:3000.
+
+### Code quality
+
+```bash
+yarn lint
+```
+
+### Production build
+
+```bash
+yarn build
+```
+
+### Run the production build
+
+```bash
+yarn start
+```
+
+## Testing and quality assurance
+
+Development has included manual verification of:
+
+- Functional behaviour.
+- Acceptance criteria.
+- Responsive breakpoint boundaries.
+- Regression scenarios.
+- Keyboard navigation.
+- Screen reader behaviour.
+- Reduced-motion preferences.
+- Layout stability and performance.
+
+Automated end-to-end testing and comprehensive release
+verification are planned before deployment.
+
+## Development status
+
+The core homepage is implemented.
+
+Project imagery, final visual refinement, release testing
+and production deployment are in progress.
+
+## Development approach
+
+This portfolio is developed through an AI-assisted,
+hands-on engineering workflow.
+
+Architectural decisions, implementation, debugging and
+verification are approached as opportunities to strengthen
+practical software engineering knowledge.
+
+## Author
+
+Qudus Adebola Lawal
+
+- [GitHub](https://github.com/AbuMahir980)
+- [LinkedIn](https://www.linkedin.com/in/qudus-lawal-7277ab267/)
+
+## Copyright and usage
+
+Copyright © 2026 Qudus Adebola Lawal.
+
+This repository is publicly available for professional
+review and demonstration. No general open-source licence
+is granted to the original portfolio code or content.
+
+Third-party dependencies and project assets remain subject
+to their respective licences and ownership rights.

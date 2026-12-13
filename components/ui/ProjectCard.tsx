@@ -62,7 +62,7 @@ export default function ProjectCard({
         >
           {coverImage ? (
             <figure>
-              <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-border bg-surface">
+              <div className="relative aspect-4/3 overflow-hidden rounded-2xl border border-border bg-surface">
                 <Image
                   src={coverImage.src}
                   alt={coverImage.alt}
@@ -81,7 +81,7 @@ export default function ProjectCard({
             </figure>
           ) : (
             <div
-              className={`relative flex aspect-[4/3] flex-col justify-between overflow-hidden rounded-2xl border border-border p-6 sm:p-10 ${
+              className={`relative flex aspect-4/3 flex-col justify-between overflow-hidden rounded-2xl border border-border p-6 sm:p-10 ${
                 isReversed
                   ? "bg-accent-soft"
                   : "bg-primary-soft"
@@ -99,7 +99,7 @@ export default function ProjectCard({
               </span>
 
               <div className="relative space-y-3">
-                <p className="break-words text-3xl font-bold tracking-tight sm:text-5xl">
+                <p className="wrap-break-word text-3xl font-bold tracking-tight sm:text-5xl">
                   {name}
                 </p>
 
