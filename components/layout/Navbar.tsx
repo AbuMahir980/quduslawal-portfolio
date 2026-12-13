@@ -4,10 +4,10 @@ import MobileMenu from "./MobileMenu";
 import Container from "@/components/ui/Container";
 
 const navigationLinks = [
-  { label: "About", href: "/#about" },
-  { label: "Work", href: "/#work" },
-  { label: "Contact", href: "/#contact" }
-
+  { label: "About", href: "#about" },
+  { label: "Work", href: "#work" },
+  { label: "Capabilities", href: "#capabilities" },
+  { label: "Contact", href: "#contact" },
 ];
 
 export default function Navbar() {
