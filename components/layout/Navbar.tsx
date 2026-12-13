@@ -17,7 +17,7 @@ export default function Navbar() {
         <Link
           href="/"
           className="text-2xl font-extrabold tracking-tight focus-indicator"
-          aria-label="Qudus Lawal - Homepage"
+          aria-label="QL. — Qudus Lawal homepage"
         >
           QL<span className="text-primary">.</span>
         </Link>

@@ -42,3 +42,8 @@ next-env.d.ts
 
 # Personal editor settings
 .vscode/
+
+# Playwright generated artifacts
+/playwright-report/
+/test-results/
+/playwright/.cache/
