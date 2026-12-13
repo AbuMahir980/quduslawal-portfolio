@@ -27,13 +27,13 @@ export default function Navbar() {
           className="hidden items-center gap-8 md:flex"
         >
           {navigationLinks.map(({ label, href }) => (
-            <Link
+            <a
               key={href}
               href={href}
               className="text-sm font-medium text-muted transition-colors hover:text-primary focus-indicator"
             >
               {label}
-            </Link>
+            </a>
           ))}
         </nav>
 

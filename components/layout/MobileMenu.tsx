@@ -59,14 +59,14 @@ export default function MobileMenu({ links }: MobileMenuProps) {
       >
         <div className="flex flex-col gap-6">
           {links.map(({ label, href }) => (
-            <Link
+            <a
               key={href}
               href={href}
               onClick={closeMenu}
               className="text-base font-medium text-muted transition-colors hover:text-primary focus-indicator"
             >
               {label}
-            </Link>
+            </a>
           ))}
 
           <Link

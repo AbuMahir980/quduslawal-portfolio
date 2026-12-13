@@ -51,6 +51,7 @@ body {
     transform: translateY(0);
   }
 }
+
 @media (prefers-reduced-motion: no-preference) {
   .animate-fade-up {
     animation-name: fade-up;
@@ -58,12 +59,23 @@ body {
     animation-timing-function: ease-out;
     animation-fill-mode: both;
   }
+
   .animate-fade-up:focus-within {
     /* Keep focused controls visible without restarting the animation. */
     opacity: 1 !important;
   }
 }
 
+@media (prefers-reduced-motion: reduce), (scripting: none) {
+  .scroll-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+.scroll-reveal:focus-within {
+  opacity: 1 !important;
+}
 @utility focus-indicator {
   @apply focus-visible:outline-2
     focus-visible:outline-offset-4
