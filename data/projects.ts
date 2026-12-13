@@ -80,6 +80,15 @@ export const projects: Project[] = [
 
     confidentialityNote:
       "Proprietary project. Source code is confidential.",
+    
+    images: [
+      {
+        src: "/images/projects/stemmets/overview.png",
+        alt: "STEMMETS learning platform website",
+        caption: "STEMMETS website.",
+        kind: "screenshot",
+      },
+    ],
   },
 
   {
@@ -115,6 +124,21 @@ export const projects: Project[] = [
     status: "unreleased",
     visibility: "private",
     ownership: "proprietary",
+
+    images: [
+      {
+        src: "/images/projects/tripwise-ai/welcome.webp",
+        alt: "TripWise AI welcome screen featuring Lisbon and account onboarding.",
+        caption: "Welcome experience.",
+        kind: "screenshot",
+      },
+      {
+        src: "/images/projects/tripwise-ai/explore.webp",
+        alt: "TripWise AI destination exploration interface with weather, destination photographs and indicative travel costs.",
+        caption: "Reconstructed Explore interface.",
+        kind: "illustration",
+      },
+    ],
 
     confidentialityNote:
       "Early-stage, unpaid project collaboration. Not publicly released.",
@@ -153,6 +177,15 @@ export const projects: Project[] = [
     status: "unreleased",
     visibility: "public",
     ownership: "personal",
+
+    images: [
+      {
+        src: "/images/projects/personal-portfolio/overview.png",
+        alt: "Personal portfolio homepage featuring editorial typography and an ivory and indigo design system",
+        caption: "Personal portfolio — desktop experience.",
+        kind: "screenshot",
+      },
+    ],
 
     repository:
       "https://github.com/AbuMahir980/quduslawal-portfolio",
@@ -193,6 +226,15 @@ export const projects: Project[] = [
 
     confidentialityNote:
       "Proprietary project. Source code is confidential.",
+    
+    images: [
+      {
+        src: "/images/projects/zulfah/overview.png",
+        alt: "Zulfah Foundation website promoting educational excellence",
+        caption: "Zulfah Foundation's public digital experience.",
+        kind: "screenshot",
+      },
+    ],
   },
 
   {
@@ -234,6 +276,16 @@ export const projects: Project[] = [
 
     packageUrl:
       "https://www.npmjs.com/package/peer-ai",
+    
+    images: [
+      {
+        src: "/images/projects/peer-ai/illustration.svg",
+        alt: "Diagram showing practice code, evaluation rubrics, AI-assisted review and defect evaluation.",
+        caption:
+          "The relationship between structured review criteria, review findings and known defects.",
+        kind: "illustration",
+      },
+    ],
   },
 
   {
@@ -265,6 +317,16 @@ export const projects: Project[] = [
       "MapLibre GL",
       "Recharts",
       "GeoJSON",
+    ],
+
+    images: [
+      {
+        src: "/images/projects/powerhop/illustration.svg",
+        alt: "Conceptual diagram of connected assets, frontend data management, telemetry and operational user roles.",
+        caption:
+          "An illustrative operational data flow using fictional visual data.",
+        kind: "illustration",
+      },
     ],
 
     status: "released",

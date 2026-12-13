@@ -21,6 +21,7 @@ type Capability = {
   title: string;
   description: string;
   context: string;
+  surface: string;
   skillGroups: SkillGroup[];
 };
 
@@ -29,6 +30,8 @@ const capabilities: Capability[] = [
     number: "01",
     icon: Layers,
     title: "Frontend engineering",
+
+    surface: "bg-primary-soft",
 
     description:
       "Turning complex requirements into intuitive, accessible and reliable digital experiences.",
@@ -110,6 +113,8 @@ const capabilities: Capability[] = [
     icon: Workflow,
     title: "Backend & integration",
 
+    surface: "bg-accent-soft",
+
     description:
       "Connecting interfaces, services and data to support meaningful business workflows.",
 
@@ -184,6 +189,8 @@ const capabilities: Capability[] = [
     icon: BrainCircuit,
     title: "Applied AI & automation",
 
+    surface: "bg-accent-soft/50",
+
     description:
       "Exploring how intelligent systems, software integrations and structured evaluation can solve practical problems.",
 
@@ -240,6 +247,8 @@ const capabilities: Capability[] = [
     number: "04",
     icon: ShieldCheck,
     title: "Application security & quality",
+
+    surface: "bg-primary-soft/50",
 
     description:
       "Looking beyond whether software works to how reliably, securely and consistently it works.",
@@ -370,6 +379,7 @@ export default function Capabilities() {
               title,
               description,
               context,
+              surface,
               skillGroups,
             }) => (
               <Reveal
@@ -378,11 +388,11 @@ export default function Capabilities() {
               >
                 <article
                   aria-labelledby={`capability-${number}`}
-                  className="w-full rounded-2xl border border-border bg-surface p-6 sm:p-8 lg:p-10"
+                  className={`w-full rounded-2xl border border-border p-6 sm:p-8 lg:p-10 ${surface}`}
                 >
                   {/* Capability identification */}
                   <div className="flex items-center justify-between">
-                    <div className="flex size-14 items-center justify-center rounded-xl bg-primary-soft text-primary">
+                    <div className="flex size-14 items-center justify-center rounded-xl bg-surface/80 text-primary">
                       <Icon
                         size={26}
                         strokeWidth={1.5}
@@ -396,7 +406,7 @@ export default function Capabilities() {
                   </div>
 
                   {/* Capability introduction */}
-                  <div className="mt-8 md:min-h-32 xl:min-h-32">
+                  <div className="mt-8 md:min-h-32">
                     <h3
                       id={`capability-${number}`}
                       className="text-2xl font-bold tracking-tight"
@@ -410,7 +420,7 @@ export default function Capabilities() {
                   </div>
 
                   {/* Independent accordion */}
-                  <details className="group mt-8 border-t border-border">
+                  <details className="group mt-8 border-t border-foreground/15">
                     <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 py-4 text-sm font-semibold text-primary focus-indicator [&::-webkit-details-marker]:hidden">
                       <span>
                         <span className="group-open:hidden">
@@ -444,10 +454,10 @@ export default function Capabilities() {
                       role="region"
                       aria-label={`${title} skills`}
                       tabIndex={0}
-                      className="max-h-[min(24rem,45dvh)] space-y-6 overflow-y-auto rounded-md p-2 pr-4 focus-indicator"
+                      className="max-h-[min(24rem,45dvh)] space-y-6 overflow-y-auto rounded-lg bg-surface/40 p-3 pr-4 focus-indicator"
                     >
                       {/* Experience context */}
-                      <p className="rounded-lg bg-primary-soft p-4 text-xs leading-relaxed text-muted">
+                      <p className="rounded-lg bg-surface/70 p-4 text-xs leading-relaxed text-muted">
                         {context}
                       </p>
 
@@ -466,7 +476,7 @@ export default function Capabilities() {
                               {skills.map((skill) => (
                                 <li
                                   key={skill}
-                                  className="max-w-full rounded-lg bg-background px-3 py-1.5 text-xs leading-relaxed wrap-break-word text-muted"
+                                  className="max-w-full rounded-lg bg-surface/80 px-3 py-1.5 text-xs leading-relaxed wrap-break-word text-muted"
                                 >
                                   {skill}
                                 </li>

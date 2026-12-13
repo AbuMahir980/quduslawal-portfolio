@@ -1,0 +1,336 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 640 480"
+  font-family="Arial, sans-serif"
+  role="img"
+  aria-labelledby="title description"
+>
+  <title id="title">PowerHop operational intelligence</title>
+
+  <desc id="description">
+    A conceptual operational data flow connecting assets,
+    frontend data management, telemetry visualization
+    and role-specific operational experiences.
+    All visual data is fictional.
+  </desc>
+
+  <defs>
+    <pattern
+      id="grid"
+      width="24"
+      height="24"
+      patternUnits="userSpaceOnUse"
+    >
+      <circle
+        cx="2"
+        cy="2"
+        r="1"
+        fill="#a5b4fc"
+        opacity=".16"
+      />
+    </pattern>
+
+    <marker
+      id="arrow"
+      markerWidth="7"
+      markerHeight="7"
+      refX="6"
+      refY="3.5"
+      orient="auto"
+    >
+      <path
+        d="M0 0 L7 3.5 L0 7Z"
+        fill="#a5b4fc"
+      />
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect
+    width="640"
+    height="480"
+    fill="#18181b"
+  />
+
+  <rect
+    width="640"
+    height="480"
+    fill="url(#grid)"
+  />
+
+  <!-- Heading -->
+  <text
+    x="32"
+    y="39"
+    font-size="12"
+    font-family="monospace"
+    letter-spacing="2"
+    fill="#a5b4fc"
+  >
+    POWERHOP / OPERATIONAL INTELLIGENCE
+  </text>
+
+  <text
+    x="32"
+    y="77"
+    font-size="27"
+    font-weight="600"
+    fill="#ffffff"
+  >
+    From readings to decisions.
+  </text>
+
+  <!-- Connected assets -->
+  <rect
+    x="32"
+    y="112"
+    width="204"
+    height="216"
+    rx="9"
+    fill="#27272a"
+    stroke="#52525b"
+  />
+
+  <text
+    x="48"
+    y="138"
+    font-size="14"
+    font-weight="600"
+    fill="#ffffff"
+  >
+    Connected assets
+  </text>
+
+  <!-- Conceptual geospatial network -->
+  <g
+    stroke="#52525b"
+    stroke-width="1.5"
+    fill="none"
+  >
+    <path d="M45 177 L95 214 L154 159 L223 210" />
+
+    <path d="M45 290 L95 214 L169 292 L223 210" />
+
+    <path d="M95 155 V214 L75 315" />
+
+    <path d="M154 159 L169 292" />
+
+    <path d="M45 245 L95 272 L223 298" />
+  </g>
+
+  <path
+    d="M58 283 L95 214 L154 159 L212 224"
+    stroke="#a5b4fc"
+    stroke-width="2"
+    stroke-dasharray="5 5"
+    fill="none"
+  />
+
+  <!-- Asset markers -->
+  <g fill="#818cf8" opacity=".2">
+    <circle cx="58" cy="283" r="12" />
+    <circle cx="95" cy="214" r="12" />
+    <circle cx="212" cy="224" r="12" />
+  </g>
+
+  <g fill="#c7d2fe">
+    <circle cx="58" cy="283" r="4.5" />
+    <circle cx="95" cy="214" r="4.5" />
+    <circle cx="212" cy="224" r="4.5" />
+  </g>
+
+  <circle
+    cx="154"
+    cy="159"
+    r="12"
+    fill="#f47c65"
+    opacity=".2"
+  />
+
+  <circle
+    cx="154"
+    cy="159"
+    r="4.5"
+    fill="#f47c65"
+  />
+
+  <!-- Data flow connections -->
+  <g
+    stroke="#a5b4fc"
+    stroke-width="1.8"
+    fill="none"
+    marker-end="url(#arrow)"
+  >
+    <path d="M236 220 H270" />
+
+    <path d="M422 220 H444 V159 H460" />
+
+    <path d="M422 220 H444 V283 H460" />
+
+    <path d="M535 328 V350" />
+
+    <path d="M535 206 H621 V377 H609" />
+  </g>
+
+  <!-- Frontend data management -->
+  <rect
+    x="272"
+    y="172"
+    width="150"
+    height="96"
+    rx="8"
+    fill="#312e81"
+    stroke="#818cf8"
+  />
+
+  <text
+    x="347"
+    y="201"
+    text-anchor="middle"
+    font-size="15"
+    font-weight="600"
+    fill="#ffffff"
+  >
+    Frontend data
+  </text>
+
+  <text
+    x="347"
+    y="219"
+    text-anchor="middle"
+    font-size="15"
+    font-weight="600"
+    fill="#ffffff"
+  >
+    management
+  </text>
+
+  <text
+    x="347"
+    y="244"
+    text-anchor="middle"
+    font-size="12"
+    fill="#e0e7ff"
+  >
+    Caching · Polling
+  </text>
+
+  <!-- Telemetry visualization -->
+  <rect
+    x="462"
+    y="112"
+    width="146"
+    height="94"
+    rx="8"
+    fill="#27272a"
+    stroke="#52525b"
+  />
+
+  <text
+    x="477"
+    y="138"
+    font-size="14"
+    font-weight="600"
+    fill="#ffffff"
+  >
+    Telemetry trends
+  </text>
+
+  <g stroke="#52525b" fill="none">
+    <path d="M477 155 H594" />
+    <path d="M477 171 H594" />
+    <path d="M477 188 H594" />
+  </g>
+
+  <path
+    d="M477 185
+       L492 170
+       L508 177
+       L523 151
+       L540 166
+       L558 147
+       L576 160
+       L594 141"
+    fill="none"
+    stroke="#a5b4fc"
+    stroke-width="2"
+  />
+
+  <!-- Operational visualization -->
+  <rect
+    x="462"
+    y="236"
+    width="146"
+    height="92"
+    rx="8"
+    fill="#27272a"
+    stroke="#52525b"
+  />
+
+  <text
+    x="477"
+    y="260"
+    font-size="14"
+    font-weight="600"
+    fill="#ffffff"
+  >
+    Operational views
+  </text>
+
+  <g fill="#818cf8">
+    <rect x="479" y="296" width="13" height="19" rx="2" />
+    <rect x="503" y="284" width="13" height="31" rx="2" />
+    <rect x="527" y="291" width="13" height="24" rx="2" />
+    <rect x="575" y="284" width="13" height="31" rx="2" />
+  </g>
+
+  <rect
+    x="551"
+    y="276"
+    width="13"
+    height="39"
+    rx="2"
+    fill="#f47c65"
+  />
+
+  <!-- Operational user roles -->
+  <rect
+    x="32"
+    y="352"
+    width="576"
+    height="58"
+    rx="8"
+    fill="#27272a"
+    stroke="#52525b"
+  />
+
+  <g fill="#a5b4fc">
+    <circle cx="52" cy="381" r="4" />
+    <circle cx="244" cy="381" r="4" />
+    <circle cx="436" cy="381" r="4" />
+  </g>
+
+  <g font-size="12" fill="#ffffff">
+    <text x="64" y="385">Technicians</text>
+
+    <text x="256" y="385">Support teams</text>
+
+    <text x="448" y="385">Administrators</text>
+  </g>
+
+  <!-- Footer -->
+  <path
+    d="M32 436 H608"
+    stroke="#52525b"
+  />
+
+  <text
+    x="32"
+    y="458"
+    font-family="monospace"
+    font-size="11"
+    fill="#d4d4d8"
+  >
+    CONCEPTUAL DATA FLOW / FICTIONAL VISUAL DATA
+  </text>
+</svg>
