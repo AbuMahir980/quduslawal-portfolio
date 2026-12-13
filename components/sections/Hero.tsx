@@ -1,6 +1,5 @@
 import Container from "@/components/ui/Container";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
-import Link from "next/link";
 
 export default function Hero() {
   return (
@@ -35,13 +34,13 @@ export default function Hero() {
           </p>
 
           <div className="flex flex-wrap items-center gap-4 animate-fade-up [animation-delay:450ms]">
-            <Link
-              href="/#work"
+            <a
+              href="#work"
               className="inline-flex min-h-12 items-center justify-center gap-3 rounded-md bg-primary px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-primary/90 focus-indicator"
             >
               Explore my work
               <ArrowRight size={18} aria-hidden="true" />
-            </Link>
+            </a>
 
             <a
               href="https://drive.google.com/file/d/18Xs4ZnGgqFMBY5qwF77V5kXz_e-Zk9rk/view?usp=sharing"
