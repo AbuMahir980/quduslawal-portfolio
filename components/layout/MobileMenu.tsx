@@ -2,7 +2,6 @@
 
 import { useState, useRef } from "react";
 import type { KeyboardEvent } from "react";
-import Link from "next/link";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 
 interface NavigationLink {
@@ -69,14 +68,14 @@ export default function MobileMenu({ links }: MobileMenuProps) {
             </a>
           ))}
 
-          <Link
-            href="/#contact"
+          <a
+            href="#contact"
             onClick={closeMenu}
             className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 font-semibold text-white focus-indicator"
           >
             Let&apos;s talk
             <ArrowUpRight size={18} aria-hidden="true" />
-          </Link>
+          </a>
         </div>
       </nav>
     </div>

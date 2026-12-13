@@ -12,7 +12,7 @@ const navigationLinks = [
 
 export default function Navbar() {
   return (
-    <header className="relative border-b border-border bg-background">
+    <header className="sticky top-0 z-50 border-b border-border bg-background md:relative md:top-auto md:z-auto">
       <Container className="flex h-20 items-center justify-between">
         <Link
           href="/"
@@ -37,12 +37,12 @@ export default function Navbar() {
           ))}
         </nav>
 
-        <Link
-          href="/#contact"
+        <a
+          href="#contact"
           className="hidden rounded-full border border-primary px-5 py-2.5 text-sm font-semibold text-primary transition-colors hover:bg-primary hover:text-white md:inline-flex focus-indicator"
         >
           Let&apos;s talk ↗
-        </Link>
+        </a>
 
         <MobileMenu links={navigationLinks} />
       </Container>

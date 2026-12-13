@@ -40,9 +40,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${manrope.variable} ${playfairDisplay.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body id="top" className="min-h-full flex flex-col">
-        <Navbar />
-        {children}
+      <body
+        id="top"
+        className="flex min-h-full flex-col"
+      >
+        <div className="flex min-w-0 flex-1 flex-col">
+          <Navbar />
+          {children}
+        </div>
+
         <Footer />
       </body>
     </html>

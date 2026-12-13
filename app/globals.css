@@ -72,7 +72,11 @@ body {
     transform: none !important;
   }
 }
-
+@media (width < 48rem) {
+  main section[id] {
+    scroll-margin-top: 5.5rem;
+  }
+}
 .scroll-reveal:focus-within {
   opacity: 1 !important;
 }
