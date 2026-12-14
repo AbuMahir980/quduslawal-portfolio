@@ -8,7 +8,7 @@ import "./globals.css";
 
 import Footer from "@/components/layout/Footer";
 import Navbar from "@/components/layout/Navbar";
-
+import { SITE_URL } from "@/data/site";
 
 const manrope = Manrope({
   variable: "--font-manrope",
@@ -30,6 +30,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+
   title: "Qudus Adebola Lawal | Software Engineer",
 
   description:
@@ -40,16 +42,23 @@ export const metadata: Metadata = {
   authors: [
     {
       name: "Qudus Adebola Lawal",
+      url: SITE_URL,
     },
   ],
 
   creator: "Qudus Adebola Lawal",
+
+  alternates: {
+    canonical: "/",
+  },
 
   openGraph: {
     title: "Qudus Adebola Lawal | Software Engineer",
 
     description:
       "I build software for a world beyond the screen. Explore my work, technical capabilities and approach to software engineering.",
+
+    url: SITE_URL,
 
     siteName: "Qudus Lawal Portfolio",
 
@@ -59,7 +68,7 @@ export const metadata: Metadata = {
   },
 
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
 
     title: "Qudus Adebola Lawal | Software Engineer",
 
@@ -68,7 +77,9 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({
+  children,
+}: LayoutProps<"/">) {
   return (
     <html
       lang="en"

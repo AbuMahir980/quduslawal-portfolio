@@ -11,7 +11,10 @@ export default defineConfig({
   ],
 
   use: {
-    baseURL: "http://localhost:3000",
+    baseURL:
+      process.env.PLAYWRIGHT_BASE_URL ||
+      "http://localhost:3000",
+
     browserName: "chromium",
     reducedMotion: "reduce",
     screenshot: "only-on-failure",

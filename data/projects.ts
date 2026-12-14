@@ -1,3 +1,5 @@
+import { SITE_URL } from "@/data/site";
+
 export type ProjectStatus =
   | "released"
   | "unreleased"
@@ -80,7 +82,7 @@ export const projects: Project[] = [
 
     confidentialityNote:
       "Proprietary project. Source code is confidential.",
-    
+
     images: [
       {
         src: "/images/projects/stemmets/overview.png",
@@ -159,11 +161,16 @@ export const projects: Project[] = [
 
     contributions: [
       "Established an editorial design system and reusable component architecture.",
-      "Implemented responsive navigation and accessible interactions.",
+      "Implemented responsive navigation, accessible interactions and reduced-motion support.",
       "Combined native CSS animations with Motion.",
       "Conducted keyboard, screen reader and reduced-motion testing.",
-      "Investigated performance using Lighthouse and Chrome DevTools.",
-      "Applied structured debugging, regression testing and version control.",
+      "Implemented automated functional, navigation and accessibility tests using Playwright and axe-core.",
+      "Verified 60 successful automated test executions across four responsive viewport configurations.",
+      "Investigated rendering performance using Lighthouse and Chrome DevTools.",
+      "Achieved local production-build Lighthouse performance scores of 100 on desktop and 90 on mobile.",
+      "Applied software composition analysis, static code analysis and passive dynamic security testing using Snyk, Semgrep and OWASP ZAP.",
+      "Implemented HTTP security headers and a Content Security Policy compatible with static rendering.",
+      "Deployed the application to Vercel and verified HTTPS enforcement, permanent redirects and production security headers.",
     ],
 
     technologies: [
@@ -172,11 +179,16 @@ export const projects: Project[] = [
       "TypeScript",
       "Tailwind CSS",
       "Motion",
+      "Playwright",
+      "axe-core",
+      "Vercel",
     ],
 
-    status: "unreleased",
+    status: "released",
     visibility: "public",
     ownership: "personal",
+
+    website: SITE_URL,
 
     images: [
       {
@@ -226,7 +238,7 @@ export const projects: Project[] = [
 
     confidentialityNote:
       "Proprietary project. Source code is confidential.",
-    
+
     images: [
       {
         src: "/images/projects/zulfah/overview.png",
@@ -276,7 +288,7 @@ export const projects: Project[] = [
 
     packageUrl:
       "https://www.npmjs.com/package/peer-ai",
-    
+
     images: [
       {
         src: "/images/projects/peer-ai/illustration.svg",
